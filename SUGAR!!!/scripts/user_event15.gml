@@ -28,7 +28,7 @@ Set parameters that are used by the CSS drawing code.
 #define CORE_css_draw
 
 // The number of alt costumes your char has, up to 32.
-num_alts = 6;
+num_alts = 11;
 
 // Whether or not to display a name for each alt.
 use_alt_names = true;
@@ -41,12 +41,17 @@ alt_ui_recolor = 0;
 
 // The list of names for the alts, if enabled.
 alt_names = [
-	"Vanilla",
-	"Blueberry",
-	"Strawberry",
-	"Mint",
-	"gray",
-	"Lemon",
+	"Default",
+	"Slime",
+	"High Contrast",
+	"OG",
+	"NES",
+	"Line Art",
+	"Candy Corn",
+	"PAMBE!!!!!!!",
+	"NAOS",
+	"Azora",
+	"Trans",
 	];
 
 
